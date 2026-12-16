@@ -7,7 +7,7 @@
   },
   "navigation": {
     "groups": [
-      {
+      {,
         "group": "Guide",
         "pages": ["index"]
       }
