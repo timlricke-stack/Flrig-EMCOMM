@@ -1,0 +1,58 @@
+---
+title: Flrig EMCOMM
+description: An organized station list that tunes your radio. Double-click a station and flrig sets the frequency, mode and filter.
+---
+
+**Download:** [Releases page](https://github.com/HamRadioMadeSimple/Flrig-EMCOMM/releases/latest) · **Video:** [Flrig EMCOMM on YouTube](https://youtu.be/0d19R0u-9FM) · **Source:** [GitHub](https://github.com/HamRadioMadeSimple/Flrig-EMCOMM)
+
+<Frame>
+  <img src="/images/screenshot_dark.png" alt="Flrig EMCOMM, dark theme" />
+</Frame>
+
+## What it does
+
+- **One click to the station.** Double-click (or press Enter) and the rig goes there: frequency, mode and filter. A single click only highlights.
+- **Tabs for everything you listen to:** Favorites, Nets (voice and digital), Emergency, Weather & Time, Shortwave, AM and FM broadcast, Ham Digital, CW, 10m FM. Add your own tabs and drag them into order.
+- **Starter list included:** WWV, VOLMET, USCG weather, Hurricane Watch Net, MAGNET, AmRRON, GhostNet, FT8/FT4/JS8/WSPR and more.
+- **★ Favorites and ✔ Reliable marks** so the stations that usually come in are always at the top.
+- **Find things fast:** search anything (name, 7.268 or 7268, mode, band, town, schedule), filter by band or by distance from home, sort by any column or by most used.
+- **Build lists with any AI.** **AI Import** writes a ready-made request for ChatGPT, Claude, Copilot and others, then reads the reply, flags duplicates and lets you review before anything is added. CSV and Excel files work too (**Import / Export**), and Export saves a list or one tab to share or back up.
+- **Live rig readout** with UTC clock, **ATU Tune** button, and kHz / MHz / rig-style frequency display.
+- **Light and dark themes**, adjustable text size, works on two monitors, full keyboard shortcuts (press **F1**).
+
+<Frame>
+  <img src="/images/screenshot_light.png" alt="Light theme with the Hotkeys box open" />
+</Frame>
+
+## Install
+
+You need **flrig** set up and talking to your radio. Its XML-RPC server (port 12345) is on by default.
+
+| | Download | Steps |
+| --- | --- | --- |
+| **Windows 10/11** | `FlrigEMCOMM_Setup_1.21.exe` | Double-click and follow the steps (click **Yes** at the administrator prompt; it installs in Program Files). If Windows says *"Windows protected your PC"*, click **More info > Run anyway**. |
+| **Linux** (Mint 21+, Ubuntu 22.04+, most others) | `FlrigEMCOMM_Ver_1.21_Linux.tar.gz` | Save it in Downloads, open a terminal and paste the three lines from [Installing on Linux](https://github.com/HamRadioMadeSimple/Flrig-EMCOMM/blob/main/docs/Installing_Flrig_EMCOMM_on_Linux.pdf). Or use `FlrigEMCOMM-x86_64.AppImage`: make it executable and double-click. |
+
+Nothing else to install. On first start the app asks where you are (grid square is fine). Your stations are saved in `flrig_stations.json`, in `%APPDATA%\Flrig EMCOMM` on Windows and `~/.local/share/flrig-emcomm` on Linux. Copy that file to back up or move your list.
+
+Printable guides (PDF): [Windows install](https://github.com/HamRadioMadeSimple/Flrig-EMCOMM/blob/main/docs/Installing_Flrig_EMCOMM_on_Windows.pdf) · [Linux install](https://github.com/HamRadioMadeSimple/Flrig-EMCOMM/blob/main/docs/Installing_Flrig_EMCOMM_on_Linux.pdf) · [User guide](https://github.com/HamRadioMadeSimple/Flrig-EMCOMM/blob/main/docs/Flrig_EMCOMM_User_Guide.pdf)
+
+## More station lists
+
+Ready-made CSV lists are in [`extras/`](https://github.com/HamRadioMadeSimple/Flrig-EMCOMM/tree/main/extras) and attached to each release: KW3KW's 300-station list, 510 amateur nets, 66 HF digital nets, 257 50 kW AM stations, extra weather and time stations, and fldigi decode targets. Import one with **Import / Export… > Open file…**; duplicates are flagged.
+
+## Run from the source code
+
+Needs Python 3.9 or newer with Tk (Windows: the python.org installer; Linux: `sudo apt install python3-tk`).
+
+```bash
+git clone https://github.com/HamRadioMadeSimple/Flrig-EMCOMM.git
+cd Flrig-EMCOMM
+python3 run.py
+```
+
+## Help and feedback
+
+Open an [issue](https://github.com/HamRadioMadeSimple/Flrig-EMCOMM/issues) with a screenshot and, if something went wrong, the file `flrig_emcomm.log` from the same folder as your station list.
+
+Copyright © 2026 KW3KW. Free software under the GNU General Public License v3.0 or later. Flrig EMCOMM is an independent project and is not part of flrig.
